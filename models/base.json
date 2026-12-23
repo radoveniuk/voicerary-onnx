@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "opset": 17,
+  "fcpe": {
+    "f0_min": 32.7,
+    "f0_max": 1975.5,
+    "out_dims": 360,
+    "sample_rate": 16000,
+    "n_fft": 1024,
+    "win": 1024,
+    "hop": 160,
+    "n_mels": 128,
+    "fmin": 0.0,
+    "fmax": 8000.0,
+    "htk": false
+  },
+  "contentvec": {
+    "sample_rate": 16000,
+    "hop": 320,
+    "dim": 768,
+    "layer": 12
+  },
+  "rmvpe": {
+    "sample_rate": 16000,
+    "n_fft": 1024,
+    "win": 1024,
+    "hop": 160,
+    "n_mels": 128,
+    "fmin": 30.0,
+    "fmax": 8000.0,
+    "htk": true,
+    "frames_multiple": 32
+  },
+  "sha256": {
+    "contentvec.onnx": "73c4ce07c3614aba1f2057f12175aebeeab81b441917e99b5533cb01dd74c348",
+    "rmvpe.onnx": "cc31341767fe3f141334531d698fbb1a4771ca6f82b46125cacb0375868c3426",
+    "fcpe.onnx": "1ef2615dc5522a87d699e5122562ed58a242d1fc613231577869f78e51b08197"
+  }
+}

@@ -1,0 +1,15 @@
+/target/
+/.venv-export/
+/.venv-dml/
+/models/*.onnx
+/voices/
+/runtime/*.dll
+/runtime/_nuget/
+/out/
+/baseline/
+/testdata/long_*.wav
+__pycache__/
+/testdata/*.pth
+/dist/
+/tools/certs/
+*.crt
